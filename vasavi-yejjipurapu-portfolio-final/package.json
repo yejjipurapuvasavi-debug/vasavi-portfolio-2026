@@ -1,0 +1,7 @@
+{
+  "name": "vasavi-yejjipurapu-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium full-screen developer portfolio for Vasavi Yejjipurapu",
+  "scripts": { "start": "python -m http.server 8080" }
+}
